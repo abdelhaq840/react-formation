@@ -1,0 +1,23 @@
+.box{
+    border: 5px solid black;
+    background-color: rgba(128, 128, 128, 0.324);
+    text-align: center;
+    width: 300px;
+    padding: 10px;
+}
+.cont{
+    display: flex;
+    justify-content: space-evenly;
+    padding: 5px;
+}
+h2{
+    color: brown;
+}
+hr{
+    border: 2px solid rgb(158, 77, 77);
+}
+.tab{
+    display: flex;
+    justify-content: center;
+}
+    
